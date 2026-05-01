@@ -1,1 +1,2 @@
 fitur login
+fitur register
